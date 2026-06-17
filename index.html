@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tianchen Tong Portfolio Cover Motion Prototype</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="stage" aria-label="Animated portfolio cover prototype">
+      <section class="cover-shell">
+        <div class="cover" id="cover">
+          <svg
+            class="atlas"
+            viewBox="0 0 1485 1050"
+            role="img"
+            aria-label="Research atlas cover diagram with animated particles"
+          >
+            <defs>
+              <filter id="softInk" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#173b2a" flood-opacity="0.07" />
+              </filter>
+            </defs>
+
+            <rect width="1485" height="1050" fill="#f7f5ef" />
+
+            <g class="construction-lines">
+              <line x1="674" y1="0" x2="674" y2="1050" />
+              <line x1="820" y1="0" x2="820" y2="1050" class="dashed" />
+              <line x1="1000" y1="0" x2="1000" y2="1050" class="dashed" />
+              <line x1="1240" y1="0" x2="1240" y2="1050" class="dashed" />
+              <line x1="1438" y1="0" x2="1438" y2="1050" class="dashed" />
+              <line x1="54" y1="930" x2="622" y2="930" />
+              <line x1="70" y1="500" x2="705" y2="500" />
+            </g>
+
+            <g class="guide-arcs">
+              <circle cx="705" cy="500" r="92" />
+              <circle cx="705" cy="500" r="212" />
+              <path d="M705 274 C840 236 965 245 1088 318 C1205 388 1280 515 1232 682 C1182 858 1005 955 820 884" />
+              <path d="M656 60 C770 88 876 150 952 252 C1040 370 1052 536 970 678 C884 826 754 862 640 806" />
+              <path d="M760 174 C930 178 1098 234 1245 340 C1355 420 1395 566 1330 705" />
+            </g>
+
+            <g class="cover-marks" aria-hidden="true">
+              <path d="M54 92 H88" />
+              <path d="M54 548 H90" />
+              <path d="M54 930 H88" />
+              <path d="M50 56 h18 v18" />
+              <path d="M1435 56 h-18 v18" />
+              <path d="M50 994 h18 v-18" />
+              <path d="M1435 994 h-18 v-18" />
+              <path d="M360 92 H432" class="muted" />
+              <path d="M628 500 H705" class="muted" />
+              <path d="M914 176 h18 M923 167 v18" class="muted" />
+              <path d="M920 812 h18 M929 803 v18" class="muted" />
+            </g>
+
+            <g class="routes" id="routes">
+              <path id="path-entry" class="route route-entry" d="M54 500 C205 500 366 500 520 500 C592 500 650 500 705 500" />
+
+              <path id="path-time" class="route primary" data-label="TIME" d="M705 500 C778 490 846 446 902 352 C950 270 968 155 1088 120 C1150 102 1238 122 1328 142" />
+              <path id="path-perception" class="route primary" data-label="PERCEPTION" d="M705 500 C780 488 885 447 972 413 C1072 374 1168 362 1290 315" />
+              <path id="path-systems" class="route primary" data-label="SYSTEMS" d="M705 500 C835 495 960 520 1094 494 C1178 478 1250 475 1330 500" />
+              <path id="path-relationships" class="route primary" data-label="RELATIONSHIPS" d="M705 500 C792 528 880 612 995 645 C1100 676 1194 616 1320 622" />
+              <path id="path-human" class="route primary" data-label="HUMAN-AI" d="M705 500 C790 558 840 700 972 748 C1080 788 1198 748 1325 760" />
+              <path id="path-possibilities" class="route primary" data-label="POSSIBILITIES" d="M705 500 C792 600 850 760 954 858 C1038 938 1160 906 1328 900" />
+
+              <path class="route secondary" d="M705 500 C840 444 920 302 1058 292 C1135 287 1196 332 1288 292" />
+              <path class="route secondary" d="M705 500 C842 512 898 452 1000 430 C1080 414 1170 472 1292 500" />
+              <path class="route secondary" d="M705 500 C815 574 900 568 984 536 C1075 502 1140 542 1292 622" />
+              <path class="route secondary" d="M705 500 C835 626 896 778 1000 816 C1076 842 1168 800 1294 760" />
+              <path class="route secondary" d="M705 500 C772 630 780 774 850 900 C902 992 1045 1010 1230 900" />
+            </g>
+
+            <g class="leader-lines">
+              <line x1="1088" y1="120" x2="1340" y2="120" />
+              <line x1="1290" y1="315" x2="1340" y2="315" />
+              <line x1="1330" y1="500" x2="1388" y2="500" />
+              <line x1="1320" y1="622" x2="1388" y2="622" />
+              <line x1="1325" y1="760" x2="1388" y2="760" />
+              <line x1="1328" y1="900" x2="1388" y2="900" />
+              <path d="M862 150 C1002 182 1052 226 1088 120" />
+              <path d="M882 858 C945 750 1015 740 954 858" />
+              <path d="M974 413 C1040 376 1078 336 1088 120" />
+            </g>
+
+            <g class="fixed-nodes" filter="url(#softInk)">
+              <circle cx="705" cy="500" r="15" class="node filled origin" />
+              <circle cx="705" cy="500" r="25" class="node hollow origin-ring" />
+              <circle cx="902" cy="352" r="7" class="node filled" />
+              <circle cx="972" cy="413" r="6" class="node filled" />
+              <circle cx="995" cy="645" r="6" class="node filled" />
+              <circle cx="954" cy="858" r="6" class="node filled" />
+              <circle cx="1088" cy="120" r="10" class="node hollow endpoint" data-route="path-time" />
+              <circle cx="1290" cy="315" r="8" class="node filled endpoint" data-route="path-perception" />
+              <circle cx="1330" cy="500" r="9" class="node hollow endpoint" data-route="path-systems" />
+              <circle cx="1320" cy="622" r="8" class="node filled endpoint" data-route="path-relationships" />
+              <circle cx="1325" cy="760" r="8" class="node hollow endpoint" data-route="path-human" />
+              <circle cx="1328" cy="900" r="8" class="node filled endpoint" data-route="path-possibilities" />
+              <circle cx="862" cy="150" r="3" class="node filled tiny" />
+              <circle cx="940" cy="292" r="4" class="node filled tiny" />
+              <circle cx="1040" cy="500" r="4" class="node filled tiny" />
+              <circle cx="1130" cy="585" r="3" class="node filled tiny" />
+              <circle cx="1120" cy="820" r="3" class="node filled tiny" />
+              <circle cx="760" cy="682" r="3" class="node filled tiny" />
+            </g>
+
+            <g class="particles" id="particles" aria-hidden="true"></g>
+          </svg>
+
+          <div class="identity">
+            <div class="theme-line">systems / perception / time / human-ai</div>
+            <h1>
+              <span>PORTFOLIO</span>
+              <strong>2026</strong>
+            </h1>
+            <div class="divider"></div>
+            <p class="name">Tianchen Tong</p>
+            <ul class="disciplines">
+              <li>Interaction Design</li>
+              <li>Speculative Systems</li>
+              <li>Digital Media Art</li>
+            </ul>
+          </div>
+
+          <div class="node-labels" aria-hidden="true">
+            <span style="--x: 1362; --y: 108">TIME</span>
+            <span style="--x: 1362; --y: 303">PERCEPTION</span>
+            <span style="--x: 1402; --y: 488">SYSTEMS</span>
+            <span style="--x: 1402; --y: 610">RELATIONSHIPS</span>
+            <span style="--x: 1402; --y: 748">HUMAN-AI</span>
+            <span style="--x: 1402; --y: 888">POSSIBILITIES</span>
+          </div>
+
+          <div class="legend" aria-hidden="true">
+            <span>research-led design</span>
+            <i></i>
+            <span>systems thinking</span>
+            <i></i>
+            <span>design fiction</span>
+            <i></i>
+            <span>human-ai relations</span>
+          </div>
+
+          <div class="interaction-hint" id="interactionHint">
+            <span id="modeText">Pointer controls branch focus</span>
+            <button type="button" id="gestureButton">Enable gesture</button>
+          </div>
+
+          <div class="page-deck" id="pageDeck" aria-live="polite">
+            <section class="portfolio-page contents-page" data-page-index="1" data-frame-name="01 Contents">
+              <p class="page-kicker">CONTENTS</p>
+              <h2>Project Index</h2>
+              <div class="project-index">
+                <article>
+                  <span>01</span>
+                  <strong>Wall-less Academy</strong>
+                  <p>AI-mediated Learning System / 无墙学院</p>
+                </article>
+                <article>
+                  <span>02</span>
+                  <strong>Borrowed Shade</strong>
+                  <p>Speculative Installation on Time Perception / 借荫</p>
+                </article>
+                <article>
+                  <span>03</span>
+                  <strong>Emotional Shelter</strong>
+                  <p>Interactive Healing Installation / 情绪疗愈系统</p>
+                </article>
+                <article>
+                  <span>04</span>
+                  <strong>Visual & Practice Works</strong>
+                  <p>Graphic Design, Event Visuals, Experimental Media</p>
+                </article>
+              </div>
+            </section>
+
+            <section class="portfolio-page project-page" data-page-index="2" data-frame-name="02 Wall-less Academy">
+              <p class="page-kicker">PROJECT 01</p>
+              <h2>Wall-less Academy</h2>
+              <p class="page-body">AI-mediated Learning System / AI 时代三元学习系统</p>
+              <div class="page-slots">
+                <i></i>
+                <i></i>
+                <i></i>
+              </div>
+            </section>
+
+            <section class="portfolio-page project-page" data-page-index="3" data-frame-name="03 Borrowed Shade">
+              <p class="page-kicker">PROJECT 02</p>
+              <h2>Borrowed Shade</h2>
+              <p class="page-body">Speculative Installation on Time Perception / 借荫</p>
+              <div class="page-slots">
+                <i></i>
+                <i></i>
+                <i></i>
+              </div>
+            </section>
+
+            <section class="portfolio-page project-page" data-page-index="4" data-frame-name="04 Emotional Shelter">
+              <p class="page-kicker">PROJECT 03</p>
+              <h2>Emotional Shelter</h2>
+              <p class="page-body">Interactive Healing Installation / Emotional Message Platform</p>
+              <div class="page-slots">
+                <i></i>
+                <i></i>
+                <i></i>
+              </div>
+            </section>
+
+            <section class="portfolio-page project-page" data-page-index="5" data-frame-name="05 Visual & Practice Works">
+              <p class="page-kicker">PROJECT 04</p>
+              <h2>Visual & Practice Works</h2>
+              <p class="page-body">Graphic Design, Event Visuals, Experimental Media</p>
+              <div class="page-slots">
+                <i></i>
+                <i></i>
+                <i></i>
+              </div>
+            </section>
+          </div>
+
+          <div class="gesture-orb" id="gestureOrb" aria-hidden="true"></div>
+          <div class="page-indicator" id="pageIndicator" aria-hidden="true">01 / 04</div>
+          <video id="camera" playsinline muted></video>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
