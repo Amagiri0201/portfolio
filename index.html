@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tianchen Tong Portfolio Cover Motion Prototype</title>
+    <title>Tianchen Tong Interactive Portfolio 2026</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
@@ -150,79 +150,240 @@
 
           <div class="page-deck" id="pageDeck" aria-live="polite">
             <section class="portfolio-page contents-page" data-page-index="1" data-frame-name="01 Contents">
-              <p class="page-kicker">CONTENTS</p>
-              <h2>Project Index</h2>
-              <div class="project-index">
-                <article>
-                  <span>01</span>
-                  <strong>Wall-less Academy</strong>
-                  <p>AI-mediated Learning System / 无墙学院</p>
-                </article>
-                <article>
-                  <span>02</span>
-                  <strong>Borrowed Shade</strong>
-                  <p>Speculative Installation on Time Perception / 借荫</p>
-                </article>
-                <article>
-                  <span>03</span>
-                  <strong>Emotional Shelter</strong>
-                  <p>Interactive Healing Installation / 情绪疗愈系统</p>
-                </article>
-                <article>
-                  <span>04</span>
-                  <strong>Visual & Practice Works</strong>
-                  <p>Graphic Design, Event Visuals, Experimental Media</p>
-                </article>
+              <div class="contents-grid">
+                <div class="contents-heading">
+                  <p class="page-kicker">CONTENTS / PORTFOLIO 2026</p>
+                  <h2>Index of Works</h2>
+                  <p class="contents-intro">
+                    Research-led interaction design across learning systems, speculative time perception,
+                    and affective urban infrastructures.
+                  </p>
+                  <div class="contents-stats" aria-label="Portfolio structure summary">
+                    <span><strong>03</strong> imported projects</span>
+                    <span><strong>14</strong> Figma boards</span>
+                    <span><strong>01</strong> archive slot</span>
+                  </div>
+                </div>
+
+                <div class="project-index" aria-label="Project index">
+                  <button type="button" class="project-row" data-target-page="2">
+                    <span class="project-number">01</span>
+                    <span class="project-main">
+                      <strong>Wall-less Academy</strong>
+                      <em>AI-mediated Learning System</em>
+                      <small>无墙学院 / AI 时代三元学习系统</small>
+                    </span>
+                    <span class="project-range">03-05</span>
+                    <span class="project-tags">learning / judgment / open knowledge</span>
+                  </button>
+
+                  <button type="button" class="project-row" data-target-page="5">
+                    <span class="project-number">02</span>
+                    <span class="project-main">
+                      <strong>Borrowed Shade</strong>
+                      <em>Speculative Installation on Time Perception</em>
+                      <small>借荫 / Borrowed Time Field</small>
+                    </span>
+                    <span class="project-range">06-09</span>
+                    <span class="project-tags">time / perception / seasonal drift</span>
+                  </button>
+
+                  <button type="button" class="project-row" data-target-page="9">
+                    <span class="project-number">03</span>
+                    <span class="project-main">
+                      <strong>Emotional Shelter</strong>
+                      <em>Affective Interaction System</em>
+                      <small>情绪疗愈系统 / 拥抱装置与情绪留言平台</small>
+                    </span>
+                    <span class="project-range">10-16</span>
+                    <span class="project-tags">touch / HRV / community emotion</span>
+                  </button>
+
+                  <button type="button" class="project-row muted-row" data-target-page="16">
+                    <span class="project-number">04</span>
+                    <span class="project-main">
+                      <strong>Visual & Practice Works</strong>
+                      <em>Graphic Design, Event Visuals, Experimental Media</em>
+                      <small>视觉与实践项目 / 后续归档位</small>
+                    </span>
+                    <span class="project-range">TBD</span>
+                    <span class="project-tags">archive / media / visual systems</span>
+                  </button>
+                </div>
               </div>
             </section>
 
-            <section class="portfolio-page project-page" data-page-index="2" data-frame-name="02 Wall-less Academy">
-              <p class="page-kicker">PROJECT 01</p>
-              <h2>Wall-less Academy</h2>
-              <p class="page-body">AI-mediated Learning System / AI 时代三元学习系统</p>
-              <div class="page-slots">
-                <i></i>
-                <i></i>
-                <i></i>
+            <section class="portfolio-page figma-page" data-page-index="2" data-frame-name="无墙学院1">
+              <div class="frame-header">
+                <span>PROJECT 01 / BOARD 01</span>
+                <strong>Wall-less Academy</strong>
+                <em>Context & Problem</em>
               </div>
+              <figure class="figma-board">
+                <img src="./assets/portfolio/01-wall-less-academy-01.png" alt="Wall-less Academy context and problem board" />
+              </figure>
             </section>
 
-            <section class="portfolio-page project-page" data-page-index="3" data-frame-name="03 Borrowed Shade">
-              <p class="page-kicker">PROJECT 02</p>
-              <h2>Borrowed Shade</h2>
-              <p class="page-body">Speculative Installation on Time Perception / 借荫</p>
-              <div class="page-slots">
-                <i></i>
-                <i></i>
-                <i></i>
+            <section class="portfolio-page figma-page" data-page-index="3" data-frame-name="无墙学院2">
+              <div class="frame-header">
+                <span>PROJECT 01 / BOARD 02</span>
+                <strong>Wall-less Academy</strong>
+                <em>System Proposal</em>
               </div>
+              <figure class="figma-board">
+                <img src="./assets/portfolio/02-wall-less-academy-02.png" alt="Wall-less Academy system proposal board" />
+              </figure>
             </section>
 
-            <section class="portfolio-page project-page" data-page-index="4" data-frame-name="04 Emotional Shelter">
-              <p class="page-kicker">PROJECT 03</p>
-              <h2>Emotional Shelter</h2>
-              <p class="page-body">Interactive Healing Installation / Emotional Message Platform</p>
-              <div class="page-slots">
-                <i></i>
-                <i></i>
-                <i></i>
+            <section class="portfolio-page figma-page" data-page-index="4" data-frame-name="无墙学院3">
+              <div class="frame-header">
+                <span>PROJECT 01 / BOARD 03</span>
+                <strong>Wall-less Academy</strong>
+                <em>Learning Journey</em>
               </div>
+              <figure class="figma-board">
+                <img src="./assets/portfolio/03-wall-less-academy-03.png" alt="Wall-less Academy learning journey board" />
+              </figure>
             </section>
 
-            <section class="portfolio-page project-page" data-page-index="5" data-frame-name="05 Visual & Practice Works">
-              <p class="page-kicker">PROJECT 04</p>
+            <section class="portfolio-page figma-page is-dark" data-page-index="5" data-frame-name="借荫1">
+              <div class="frame-header">
+                <span>PROJECT 02 / BOARD 01</span>
+                <strong>Borrowed Shade</strong>
+                <em>Research Claim</em>
+              </div>
+              <figure class="figma-board">
+                <img src="./assets/portfolio/04-borrowed-time-01.png" alt="Borrowed Shade research claim board" />
+              </figure>
+            </section>
+
+            <section class="portfolio-page figma-page is-dark" data-page-index="6" data-frame-name="借荫2">
+              <div class="frame-header">
+                <span>PROJECT 02 / BOARD 02</span>
+                <strong>Borrowed Shade</strong>
+                <em>Experience & Speculation</em>
+              </div>
+              <figure class="figma-board">
+                <img src="./assets/portfolio/05-borrowed-time-02.png" alt="Borrowed Shade experience and speculation board" />
+              </figure>
+            </section>
+
+            <section class="portfolio-page figma-page is-dark" data-page-index="7" data-frame-name="借荫3">
+              <div class="frame-header">
+                <span>PROJECT 02 / BOARD 03</span>
+                <strong>Borrowed Shade</strong>
+                <em>Concept Development</em>
+              </div>
+              <figure class="figma-board">
+                <img src="./assets/portfolio/06-borrowed-time-03.png" alt="Borrowed Shade concept development board" />
+              </figure>
+            </section>
+
+            <section class="portfolio-page figma-page is-dark" data-page-index="8" data-frame-name="借荫4">
+              <div class="frame-header">
+                <span>PROJECT 02 / BOARD 04</span>
+                <strong>Borrowed Shade</strong>
+                <em>Sketch & System Logic</em>
+              </div>
+              <figure class="figma-board">
+                <img src="./assets/portfolio/07-borrowed-time-04.png" alt="Borrowed Shade sketch and system logic board" />
+              </figure>
+            </section>
+
+            <section class="portfolio-page figma-page warm-page" data-page-index="9" data-frame-name="cove1">
+              <div class="frame-header">
+                <span>PROJECT 03 / BOARD 01</span>
+                <strong>Emotional Shelter</strong>
+                <em>Urban Emotional Infrastructure</em>
+              </div>
+              <figure class="figma-board">
+                <img src="./assets/portfolio/08-emotional-shelter-01.png" alt="Emotional Shelter urban infrastructure overview board" />
+              </figure>
+            </section>
+
+            <section class="portfolio-page figma-page warm-page" data-page-index="10" data-frame-name="cove2">
+              <div class="frame-header">
+                <span>PROJECT 03 / BOARD 02</span>
+                <strong>Emotional Shelter</strong>
+                <em>Background Research</em>
+              </div>
+              <figure class="figma-board">
+                <img src="./assets/portfolio/09-emotional-shelter-02.png" alt="Emotional Shelter background research board" />
+              </figure>
+            </section>
+
+            <section class="portfolio-page figma-page warm-page" data-page-index="11" data-frame-name="cove3">
+              <div class="frame-header">
+                <span>PROJECT 03 / BOARD 03</span>
+                <strong>Emotional Shelter</strong>
+                <em>User Journey & Ideation</em>
+              </div>
+              <figure class="figma-board">
+                <img src="./assets/portfolio/10-emotional-shelter-03.png" alt="Emotional Shelter user journey and ideation board" />
+              </figure>
+            </section>
+
+            <section class="portfolio-page figma-page warm-page" data-page-index="12" data-frame-name="cove4">
+              <div class="frame-header">
+                <span>PROJECT 03 / BOARD 04</span>
+                <strong>Emotional Shelter</strong>
+                <em>Technical Modules</em>
+              </div>
+              <figure class="figma-board">
+                <img src="./assets/portfolio/11-emotional-shelter-04.png" alt="Emotional Shelter technical modules board" />
+              </figure>
+            </section>
+
+            <section class="portfolio-page figma-page warm-page" data-page-index="13" data-frame-name="cove5">
+              <div class="frame-header">
+                <span>PROJECT 03 / BOARD 05</span>
+                <strong>Emotional Shelter</strong>
+                <em>Signal & Feedback System</em>
+              </div>
+              <figure class="figma-board">
+                <img src="./assets/portfolio/12-emotional-shelter-05.png" alt="Emotional Shelter signal and feedback system board" />
+              </figure>
+            </section>
+
+            <section class="portfolio-page figma-page warm-page" data-page-index="14" data-frame-name="cove6">
+              <div class="frame-header">
+                <span>PROJECT 03 / BOARD 06</span>
+                <strong>Emotional Shelter</strong>
+                <em>Experience Story</em>
+              </div>
+              <figure class="figma-board">
+                <img src="./assets/portfolio/13-emotional-shelter-06.png" alt="Emotional Shelter experience story board" />
+              </figure>
+            </section>
+
+            <section class="portfolio-page figma-page warm-page" data-page-index="15" data-frame-name="cove7">
+              <div class="frame-header">
+                <span>PROJECT 03 / BOARD 07</span>
+                <strong>Emotional Shelter</strong>
+                <em>Digital Interaction System</em>
+              </div>
+              <figure class="figma-board">
+                <img src="./assets/portfolio/14-emotional-shelter-07.png" alt="Emotional Shelter digital interaction system board" />
+              </figure>
+            </section>
+
+            <section class="portfolio-page archive-page" data-page-index="16" data-frame-name="Visual & Practice Works">
+              <p class="page-kicker">PROJECT 04 / ARCHIVE SLOT</p>
               <h2>Visual & Practice Works</h2>
-              <p class="page-body">Graphic Design, Event Visuals, Experimental Media</p>
-              <div class="page-slots">
-                <i></i>
-                <i></i>
-                <i></i>
+              <p class="page-body">
+                Graphic design, event visuals, and experimental media practice can be added here
+                once the Figma boards are ready.
+              </p>
+              <div class="archive-lines" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
               </div>
             </section>
           </div>
 
           <div class="gesture-orb" id="gestureOrb" aria-hidden="true"></div>
-          <div class="page-indicator" id="pageIndicator" aria-hidden="true">01 / 04</div>
+          <div class="page-indicator" id="pageIndicator" aria-hidden="true">01 / 17</div>
           <video id="camera" playsinline muted></video>
         </div>
       </section>

@@ -1,4 +1,7 @@
-.vercel
 node_modules
 *.log
 preview-*.png
+
+.vercel
+output/
+NUL

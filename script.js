@@ -5,6 +5,7 @@ const modeText = document.querySelector("#modeText");
 const camera = document.querySelector("#camera");
 const pageDeck = document.querySelector("#pageDeck");
 const portfolioPages = [...document.querySelectorAll(".portfolio-page")];
+const projectRows = [...document.querySelectorAll(".project-row[data-target-page]")];
 const pageIndicator = document.querySelector("#pageIndicator");
 const gestureOrb = document.querySelector("#gestureOrb");
 
@@ -50,6 +51,12 @@ let swipeSamples = [];
 let lastSwipeAt = 0;
 let openPalmActive = false;
 let openPalmSince = 0;
+
+function getInitialPage() {
+  const pageParam = new URLSearchParams(window.location.search).get("page");
+  const parsed = Number(pageParam);
+  return Number.isFinite(parsed) ? clamp(Math.round(parsed), 0, pageCount - 1) : 0;
+}
 
 function clamp(value, min, max) {
   return Math.max(min, Math.min(max, value));
@@ -458,6 +465,12 @@ function bindEvents() {
   cover.addEventListener("touchmove", handleTouchMove, { passive: true });
   cover.addEventListener("touchend", handleTouchEnd);
   gestureButton.addEventListener("click", setupGesture);
+  for (const row of projectRows) {
+    row.addEventListener("click", () => {
+      const targetPage = Number(row.dataset.targetPage);
+      if (Number.isFinite(targetPage)) setPage(targetPage);
+    });
+  }
 
   window.addEventListener("keydown", (event) => {
     if (event.key === "ArrowDown" || event.key === "PageDown") changePage(1);
@@ -472,6 +485,11 @@ function bindEvents() {
 
 seedParticles();
 setFocus(activeRoute);
-setPage(0);
+const initialPage = getInitialPage();
+if (initialPage !== 0) cover.classList.add("no-page-transition");
+setPage(initialPage);
+requestAnimationFrame(() => {
+  cover.classList.remove("no-page-transition");
+});
 bindEvents();
 startLoop();
